@@ -18,11 +18,13 @@ La falta de monitoreo en tiempo real impide advertir a las personas sobre qué z
  * Panel para las autoridades con puntos críticos, gestión de reportes y estadísticas.
 
 **Stack tecnológico**
+
 React + Vite + Tailwind (PWA) · Leaflet · Python + FastAPI ·
 PostgreSQL + PostGIS · Supabase Auth · API de modelo de lenguaje ·
 Nominatim · OpenRouteService · Open-Meteo · Figma · GitHub
 
 **Arquitectura del sistema**
+
 Arquitectura cliente-servidor en capas: PWA (React) → API REST (FastAPI)
 → base de datos geoespacial y servicios externos (IA, geocodificación,
 ruteo, clima). ser con java
