@@ -19,7 +19,9 @@ La falta de monitoreo en tiempo real impide advertir a las personas sobre qué z
 
 **Stack tecnológico**
 
+
 **Arquitectura del sistema**
+
 
 **Integrantes**
 - Lara Duran Rogelio - @rogelioLD06
@@ -27,4 +29,5 @@ La falta de monitoreo en tiempo real impide advertir a las personas sobre qué z
 - Reyes Ramirez Abril Alin - @abrey97
 
 **Enlace al prototipo de alta fidelidad**
+https://www.figma.com/design/k2RQ5QuPTdYVYHv8sj6mCx/Untitled?node-id=0-1&t=HAOnybDTbhl2BLOD-1 
 
