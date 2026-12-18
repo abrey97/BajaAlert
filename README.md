@@ -22,9 +22,9 @@ La falta de monitoreo en tiempo real impide advertir a las personas sobre qué z
 **Arquitectura del sistema**
 
 **Integrantes**
-Lara Duran Rogelio - @
-Ramirez Delgado Axel Andres - @elkidd7
-Reyes Ramirez Abril Alin - @abrey97
+- Lara Duran Rogelio - @rogelioLD06
+- Ramirez Delgado Axel Andres - @elkidd7
+- Reyes Ramirez Abril Alin - @abrey97
 
 **Enlace al prototipo de alta fidelidad**
 
