@@ -27,7 +27,7 @@ Nominatim · OpenRouteService · Open-Meteo · Figma · GitHub
 
 Arquitectura cliente-servidor en capas: PWA (React) → API REST (FastAPI)
 → base de datos geoespacial y servicios externos (IA, geocodificación,
-ruteo, clima). ser con java
+ruteo, clima). 
 
 **Integrantes**
 - Lara Duran Rogelio - @rogelioLD06
