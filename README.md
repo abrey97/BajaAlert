@@ -1,8 +1,7 @@
 # ATE2-BajaAlert
 
-**BajaAlert **
 Actualmente las inundaciones repentinas y el aumento de accidentes viales en Baja California provocados por un drenaje pluvial insuficiente ante lluvias intensas de corta duración.
-La falta de monitoreo en tiempo real impide advertir a las personas sobre qué zonas y vialidades pueden colapsar por el agua. Debido a que instalar y mantener sensores físicos en cada calle resulta poco práctico, costoso y complejo de implementar de manera eficiente, en este proyecto aprovecharemos los reportes que los propios ciudadanos publican durante las lluvias, convirtiendo esos datos dispersos en una solución de monitoreo inmediata y sin necesidad de instalar hardware en las calles.
+La falta de monitoreo en tiempo real impide advertir a las personas sobre qué zonas y vialidades pueden colapsar por el agua. Debido a que instalar y mantener sensores físicos en cada calle resulta poco práctico, costoso y complejo de implementar de manera eficiente, en este proyecto aprovecharemos los reportes que los propios ciudadanos publican durante las lluvias, convirtiendo esos datos dispersos en una solución de monitoreo inmediata y sin necesidad de instalar hardware en las calles, creando **BajaAlert**.
 
 **Para analizar estos datos nos apoyamos en cuatro tecnologías:**
  * Procesamiento de Lenguaje Natural (NLP): Para interpretar publicaciones informales y extraer calles y niveles de riesgo.
